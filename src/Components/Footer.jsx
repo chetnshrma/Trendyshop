@@ -2,6 +2,6 @@
 
 export default function footer() {
   return (
-    <div>footer</div>
+    <div>This is my shop footer</div>
   )
 }
